@@ -23,10 +23,11 @@ curl -X "GET" "http://127.0.0.1:8765/api/bridgeInfo.json"
 ***
 
 #### `POST /api/saveBridgeConfig`
-**Params:** xxx
-**Response type:** `application/json`
-**Returns:** 
-**Example:**
+- **Params:** xxx
+- **Response type:** `application/json`
+- **Returns:** 
+
+Example:
 ```
 curl -X „POST“ „http://127.0.0.1:8765/api/saveBridgeConfig“ \
      -H „Content-Type: application/json; charset=utf-8“ \
@@ -43,9 +44,10 @@ curl -X „POST“ „http://127.0.0.1:8765/api/saveBridgeConfig“ \
 ***
 
 #### `GET /api/createConfigBackup`
-Params: none
-Response type: `application/json`
-Returns: 
+- **Params:** none
+- **Response type:** `application/json`
+- **Returns:** 
+
 Example:
 ```
 curl -X „GET“ „http://127.0.0.1:8765/api/createConfigBackup“
