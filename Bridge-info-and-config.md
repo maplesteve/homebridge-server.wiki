@@ -9,13 +9,13 @@ Example:
 curl -X "GET" "http://127.0.0.1:8765/api/bridgeInfo.json"
 
 {
-  "bridgePin": "031-45-154",		// 'pin' from config.json
-  "bridgeName": "Homebridge",		// 'name' from config.json
+  "bridgePin": "031-45-154",		   // 'pin' from config.json
+  "bridgeName": "Homebridge",		   // 'name' from config.json
   "bridgeUsername": "CC:22:3D:E3:CE:30",   // 'username' from config.json
   "bridgeVersion": "0.4.16",
   "latestVersion": "0.4.16",
-  "bridgeMemoryUsed": 12812656,
-  "bridgeUptime": 366.257,
+  "bridgeMemoryUsed": 12812656,            // Bytes
+  "bridgeUptime": 366.257,                 // Seconds
   "bridgeHostOS": "Darwin x64, Release 16.4.0"
 }
 ```
@@ -32,8 +32,8 @@ Example:
 curl -X „POST“ „http://127.0.0.1:8765/api/saveBridgeConfig“ \
      -H „Content-Type: application/json; charset=utf-8“ \
      -d $’{
-  „name“: „neuer name“,
-  „key2“: „wert2 mit leer“
+  „key1“: „value1“,
+  „key2“: „value2“
 }’
 
 {
