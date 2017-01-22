@@ -1,7 +1,8 @@
 #### `GET /api/searchPlugins`
-Params: A search term
-Response type: `application/json`
-Returns:
+- **Params:** A search term
+- **Response type:** `application/json`
+- **Returns:**
+
 Example:
 ```
 curl -X "GET" "http://127.0.0.1:8765/api/searchPlugins?server"
@@ -48,9 +49,10 @@ curl -X "GET" "http://127.0.0.1:8765/api/searchPlugins?server"
 ```
 
 #### `GET /api/installedPlugins`
-Params: none
-Response type: `application/json`
-Returns: 
+- **Params:** none
+- **Response type:** `application/json`
+- **Returns:** 
+
 Example:
 ```
 curl -X "GET" "http://127.0.0.1:8765/api/installedPlugins"
@@ -72,9 +74,9 @@ curl -X "GET" "http://127.0.0.1:8765/api/installedPlugins"
 ```
 
 #### `GET /api/installPlugin`
-Params: xxx
-Response type: `text/text`
-Returns:
+- **Params:** xxx
+- **Response type:** `text/text`
+- **Returns:**
 
 Example:
 ```
@@ -89,9 +91,9 @@ curl -X "GET" "http://127.0.0.1:8765/api/installPlugin?homebridge-camera-ffmpeg"
 ```
 
 #### `GET /api/updatePlugin`
-Params: xxx
-Response type: `text/text`
-Returns:
+- **Params:** xxx
+- **Response type:** `text/text`
+- **Returns:**
 
 Example:
 ```
@@ -106,9 +108,9 @@ curl -X "GET" "http://127.0.0.1:8765/api/updatePlugin?homebridge-camera-ffmpeg"
 ```
 
 #### `GET /api/removePlugin`
-Params: xxx
-Response type: `text/text`
-Returns:
+- **Params:** xxx
+- **Response type:** `text/text`
+- **Returns:**
 
 Example:
 ```
