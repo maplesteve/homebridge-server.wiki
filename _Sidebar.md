@@ -1,0 +1,7 @@
+- [Home]()
+- [HTTP API](HTTP API Overview)
+  - [Bridge config and info](Bridge config and info)
+  - [Platforms](Platforms)
+  - [Accessories](Accessories)
+  - [Plugins](Plugins)
+  - [Misc](Misc)
