@@ -1,8 +1,8 @@
-### Platforms
 #### `GET /api/installedPlatforms.json`
-Params: none
-Response type: `application/json`
-Returns: JSON array containing all configured platforms
+- **Params:** none
+- **Response type:** `application/json`
+- **Returns:** JSON array containing all configured platforms
+
 Example:
 ```
 curl -X "GET" "http://127.0.0.1:8765/api/installedPlatforms.json"
@@ -25,4 +25,11 @@ curl -X "GET" "http://127.0.0.1:8765/api/installedPlatforms.json"
 ]
 ```
 
+***
+
 #### `POST /api/savePlatformConfig`
+- **Params:** none
+- **Response type:** `application/json`
+- **Returns:** JSON array containing all configured platforms
+
+Example:
