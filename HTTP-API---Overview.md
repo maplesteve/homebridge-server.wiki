@@ -1,16 +1,17 @@
 # HomeBridge Server API
 ## Overview
-### Bridge info and config
+### [Bridge info and config](HTTP-API/Bridge info and config)
 - bridgeInfo.json
 - saveBridgeConfig
 - createConfigBackup
 
-### Platforms
+### [Platforms](HTTP-API/Platforms)
 - installedPlatforms.json
 - savePlatformConfig
 
 ### Accessories
 - accessories.json
+[Documentation](HTTP API: Accessories)
 
 ### Plugins
 - searchPlugins
@@ -19,8 +20,11 @@
 - updatePlugin
 - removePlugin
 
+[Documentation](HTTP API: Plugins)
+
 ### Misc
 - restartHomebridge
+[Documentation](HTTP API: Misc)
 
 
 ### Bridge info and config
@@ -248,4 +252,3 @@ curl -X "GET" "http://127.0.0.1:8765/api/removePlugin?homebridge-camera-ffmpeg"
 ### Misc
 #### `GET /api/restartHomebridge`
 Params: none
-
