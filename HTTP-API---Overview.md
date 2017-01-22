@@ -1,30 +1,26 @@
 # HomeBridge Server API
 ## Overview
-### [Bridge info and config](HTTP-API/Bridge info and config)
+### [Bridge info and config](Bridge info and config)
 - bridgeInfo.json
 - saveBridgeConfig
 - createConfigBackup
 
-### [Platforms](HTTP-API/Platforms)
+### [Platforms](Platforms)
 - installedPlatforms.json
 - savePlatformConfig
 
-### Accessories
+### [Accessories](Accessories)
 - accessories.json
-[Documentation](HTTP API: Accessories)
 
-### Plugins
+### [Plugins](Plugins)
 - searchPlugins
 - installedPlugins
 - installPlugin
 - updatePlugin
 - removePlugin
 
-[Documentation](HTTP API: Plugins)
-
-### Misc
+### [Misc](Misc)
 - restartHomebridge
-[Documentation](HTTP API: Misc)
 
 
 ### Bridge info and config
