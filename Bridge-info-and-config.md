@@ -4,7 +4,7 @@
 - **Response type:** `application/json`
 - **Returns:** JSON object with config and further information of the homebridge instance.
 
-**Example:**
+Example:
 ```
 curl -X "GET" "http://127.0.0.1:8765/api/bridgeInfo.json"
 
@@ -19,6 +19,8 @@ curl -X "GET" "http://127.0.0.1:8765/api/bridgeInfo.json"
   "bridgeHostOS": "Darwin x64, Release 16.4.0"
 }
 ```
+
+***
 
 #### `POST /api/saveBridgeConfig`
 **Params:** xxx
@@ -37,6 +39,8 @@ curl -X „POST“ „http://127.0.0.1:8765/api/saveBridgeConfig“ \
   „result“: true
 }
 ```
+
+***
 
 #### `GET /api/createConfigBackup`
 Params: none
