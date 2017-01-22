@@ -1,6 +1,6 @@
 # HomeBridge Server API
 ## Overview
-### [Bridge info and config](Bridge info and config)
+### [Bridge info and config](Bridge-info-and-config)
 - bridgeInfo.json
 - saveBridgeConfig
 - createConfigBackup
