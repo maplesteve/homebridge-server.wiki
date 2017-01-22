@@ -1,6 +1,6 @@
 - [Home]()
 - [HTTP API](HTTP-API---Overview)
-  - [Bridge config and info](Bridge config and info)
+  - [Bridge config and info](Bridge-info-and-config)
   - [Platforms](Platforms)
   - [Accessories](Accessories)
   - [Plugins](Plugins)
